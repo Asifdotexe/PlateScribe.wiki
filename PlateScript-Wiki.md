@@ -1,6 +1,6 @@
 ## Components of PlateScribe
 
-### 1. Modules
+### Modules
 
 #### `xml_parser.py`
 
